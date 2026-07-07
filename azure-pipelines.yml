@@ -1,0 +1,26 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  buildConfiguration: 'Release'
+
+steps:
+- task: UseDotNet@2
+  inputs:
+    packageType: 'sdk'
+    version: '8.x'
+
+- script: dotnet restore EnterpriseAIPlatform.sln
+  displayName: Restore
+
+- script: dotnet build EnterpriseAIPlatform.sln --configuration $(buildConfiguration) --no-restore
+  displayName: Build
+
+- script: dotnet publish src/EnterpriseAI.Api/EnterpriseAI.Api.csproj --configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)
+  displayName: Publish
+
+- publish: $(Build.ArtifactStagingDirectory)
+  artifact: enterprise-ai-platform

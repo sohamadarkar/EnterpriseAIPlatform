@@ -1,0 +1,22 @@
+name: docker
+
+on:
+  workflow_dispatch:
+    inputs:
+      imageTag:
+        description: Image tag
+        required: true
+        default: latest
+
+jobs:
+  docker-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Docker build
+        run: docker build -f src/EnterpriseAI.Api/Dockerfile -t enterprise-ai-platform:${{ github.event.inputs.imageTag }} ./src
+
+      - name: Docker image list
+        run: docker images

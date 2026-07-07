@@ -1,0 +1,50 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EnterpriseAI.Api/1.0.0": {
+        "dependencies": {
+          "EnterpriseAI.Core": "1.0.0",
+          "EnterpriseAI.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "EnterpriseAI.Api.dll": {}
+        }
+      },
+      "EnterpriseAI.Core/1.0.0": {
+        "runtime": {
+          "EnterpriseAI.Core.dll": {}
+        }
+      },
+      "EnterpriseAI.Infrastructure/1.0.0": {
+        "dependencies": {
+          "EnterpriseAI.Core": "1.0.0"
+        },
+        "runtime": {
+          "EnterpriseAI.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EnterpriseAI.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EnterpriseAI.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EnterpriseAI.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

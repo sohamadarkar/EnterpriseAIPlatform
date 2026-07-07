@@ -1,0 +1,15 @@
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\bin\Debug\net8.0\EnterpriseAI.Infrastructure.deps.json
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\bin\Debug\net8.0\EnterpriseAI.Infrastructure.dll
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\bin\Debug\net8.0\EnterpriseAI.Infrastructure.pdb
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\bin\Debug\net8.0\EnterpriseAI.Core.dll
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\bin\Debug\net8.0\EnterpriseAI.Core.pdb
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\EnterpriseAI.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\EnterpriseAI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\EnterpriseAI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\EnterpriseAI.Infrastructure.AssemblyInfo.cs
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\EnterpriseAI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\Enterpri.EBF2C002.Up2Date
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\EnterpriseAI.Infrastructure.dll
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\refint\EnterpriseAI.Infrastructure.dll
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\EnterpriseAI.Infrastructure.pdb
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Infrastructure\obj\Debug\net8.0\ref\EnterpriseAI.Infrastructure.dll

@@ -1,0 +1,2 @@
+Enterprise AI Platform — Final .NET Demo Package
+Presenter-friendly guided demo for Safety, Robustness and Alignment

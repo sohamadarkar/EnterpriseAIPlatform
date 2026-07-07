@@ -1,0 +1,11 @@
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\bin\Debug\net8.0\EnterpriseAI.Core.deps.json
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\bin\Debug\net8.0\EnterpriseAI.Core.dll
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\bin\Debug\net8.0\EnterpriseAI.Core.pdb
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\EnterpriseAI.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\EnterpriseAI.Core.AssemblyInfoInputs.cache
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\EnterpriseAI.Core.AssemblyInfo.cs
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\EnterpriseAI.Core.csproj.CoreCompileInputs.cache
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\EnterpriseAI.Core.dll
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\refint\EnterpriseAI.Core.dll
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\EnterpriseAI.Core.pdb
+C:\Users\soada\Downloads\EnterpriseAIPlatform_Final_DotNet_Demo\src\EnterpriseAI.Core\obj\Debug\net8.0\ref\EnterpriseAI.Core.dll

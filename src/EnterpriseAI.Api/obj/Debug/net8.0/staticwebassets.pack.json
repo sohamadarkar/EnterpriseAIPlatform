@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\image(1).png",
+      "PackagePath": "staticwebassets\\assets\\image(1).png"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\image(2).png",
+      "PackagePath": "staticwebassets\\assets\\image(2).png"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\image(3).png",
+      "PackagePath": "staticwebassets\\assets\\image(3).png"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\image(4).png",
+      "PackagePath": "staticwebassets\\assets\\image(4).png"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\image(5).png",
+      "PackagePath": "staticwebassets\\assets\\image(5).png"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\image.png",
+      "PackagePath": "staticwebassets\\assets\\image.png"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\patterns-red.jpg",
+      "PackagePath": "staticwebassets\\assets\\patterns-red.jpg"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\assets\\patterns-with-logo-red.jpg",
+      "PackagePath": "staticwebassets\\assets\\patterns-with-logo-red.jpg"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\soada\\Downloads\\EnterpriseAIPlatform_Final_DotNet_Demo\\src\\EnterpriseAI.Api\\wwwroot\\styles.css",
+      "PackagePath": "staticwebassets\\styles.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EnterpriseAI.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EnterpriseAI.Api.props",
+      "PackagePath": "build\\EnterpriseAI.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EnterpriseAI.Api.props",
+      "PackagePath": "buildMultiTargeting\\EnterpriseAI.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EnterpriseAI.Api.props",
+      "PackagePath": "buildTransitive\\EnterpriseAI.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,21 @@
+services:
+  enterprise-ai-platform:
+    build:
+      context: ./src
+      dockerfile: EnterpriseAI.Api/Dockerfile
+    ports:
+      - "5077:8080"
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ASPNETCORE_ENVIRONMENT: Development
+      ENTERPRISE_AI_STORAGE_PATH: /data
+    volumes:
+      - enterprise-ai-data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/live"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  enterprise-ai-data:

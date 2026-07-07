@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Enterprise AI Platform v4.0</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><img src="/assets/patterns-with-logo-red.jpg" alt="Brand" /></div>
+        <div>
+          <h1>Enterprise AI</h1>
+          <p>Phase 4 UI Excellence</p>
+        </div>
+      </div>
+
+      <button onclick="showExecutive()" class="nav active" id="nav-executive">Executive</button>
+      <button onclick="showStory()" class="nav" id="nav-story">Story</button>
+      <button onclick="showAssistant()" class="nav" id="nav-assistant">Assistant</button>
+      <button onclick="showDemoMode()" class="nav" id="nav-demomode">Guided Demo</button>
+      <button onclick="showAgents()" class="nav" id="nav-agents">Agents</button>
+      <button onclick="showAiLab()" class="nav" id="nav-ailab">AI Lab</button>
+      <button onclick="showOperations()" class="nav" id="nav-operations">Operations</button>
+      <button onclick="showMonitoring()" class="nav" id="nav-monitoring">Monitoring</button>
+      <button onclick="showDocuments()" class="nav" id="nav-documents">Documents</button>
+      <button onclick="showSearch()" class="nav" id="nav-search">Search / RAG</button>
+      <button onclick="showApprovals()" class="nav" id="nav-approvals">Approvals</button>
+      <button onclick="showAudit()" class="nav" id="nav-audit">Audit</button>
+      <button onclick="showSecurity()" class="nav" id="nav-security">Security</button>
+      <button onclick="showSecurityCenter()" class="nav" id="nav-securitycenter">Security Center</button>
+      <button onclick="showAdmin()" class="nav" id="nav-admin">Admin</button>
+      <button onclick="showPortfolio()" class="nav" id="nav-portfolio">Portfolio</button>
+
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        v4.0 Premium UI
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h2 id="pageTitle">Executive Dashboard</h2>
+          <p id="pageSubtitle">Enterprise AI safety, reliability and governance at a glance</p>
+        </div>
+        <div class="top-actions">
+          <button class="ghost" onclick="toggleTheme()">Theme</button>
+          <button class="ghost" onclick="toggleKiosk()">Kiosk</button>
+          <button class="ghost" onclick="resetDemo()">Reset</button>
+          <span class="pill">Portable</span>
+        </div>
+      </header>
+
+      <section id="app"></section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
